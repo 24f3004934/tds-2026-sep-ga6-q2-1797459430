@@ -1,0 +1,4 @@
+# Reproducible extraction instructions
+1. Fetch the interactive chart URL.
+2. Extract exact revenue values mapped to date codes.
+3. Output formatted JSON to report.json.
